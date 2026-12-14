@@ -59,7 +59,7 @@ In IntelliJ IDEA, you can also right-click `testng.xml` and select **Run**.
 
 All 9 test cases passed in a local run.
 
-![Test results](screenshot/testcase_screenshot.jpg)
+![Test results](screenshot/testcase_screenshot.jpeg)
 
 ## Author
 
