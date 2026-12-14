@@ -1,20 +1,67 @@
-# AutomationExercise UI automation
+# E-commerce UI Test Automation
 
-Needs JDK 17+, Maven and Google Chrome. Selenium downloads the driver itself.
+Automated UI tests for [Automation Exercise](https://automationexercise.com), a practice e-commerce website, built with Selenium WebDriver and TestNG using the Page Object Model.
 
-    mvn test                    # visible browser
-    mvn test -Dheadless=true    # headless
+## Tech stack
 
-Reports: `target/surefire-reports/index.html`
-Failure screenshots: `target/screenshots/`
+| Tool | Purpose |
+|---|---|
+| Java 17+ | Programming language |
+| Selenium WebDriver 4.35.0 | Browser automation |
+| TestNG 7.11.0 | Test execution and assertions |
+| Maven | Build and dependencies |
+| GitHub Actions | Continuous integration |
 
-- `base/` driver setup, config, screenshots
-- `pages/` page objects (locators and actions)
-- `tests/` test cases and assertions
+## Test coverage (9 tests)
 
-For a real application, do not commit real credentials. Pass them from CI secrets.
+| Module | Test case | What it checks |
+|---|---|---|
+| Account | `registerLogoutLoginDelete` | Register, logout, login and delete account |
+| Account | `invalidLogin` | Error message for wrong credentials |
+| Product | `search` | Product search shows results |
+| Product | `categoryAndBrandFilter` | Category and brand pages |
+| Product | `submitReview` | Product review submission |
+| Cart | `addCheckQuantityAndRemove` | Cart quantity and item removal |
+| Checkout | `placeOrder` | Order placement with dummy payment data |
+| Forms | `contactUs` | Contact form submission |
+| Forms | `subscribe` | Email subscription |
+
+## Project structure
+
+```
+src/test/java/com/qa/
+  base/    driver setup, config, screenshot listener
+  pages/   page objects
+  tests/   test classes
+src/test/resources/config.properties
+testng.xml
+```
+
+## How to run
+
+Requires JDK 17+, Maven and Google Chrome.
+
+```bash
+git clone https://github.com/ranjita-Dev815/selenium-testng-ecommerce-automation.git
+cd selenium-testng-ecommerce-automation
+mvn test                    # visible browser
+mvn test -Dheadless=true    # headless
+```
+
+In IntelliJ IDEA, you can also right-click `testng.xml` and select **Run**.
+
+## Reports
+
+- HTML report (Maven run): `target/surefire-reports/index.html`
+- Failure screenshots: `target/screenshots/`
+
 ## Test results
 
-9/9 test cases passed.
+All 9 test cases passed in a local run.
 
-![Test results](screenshot/testcase_screenshot.jpeg)
+![Test results](screenshot/testcase_screenshot.jpg)
+
+## Author
+
+Ranjita Kumari
+
