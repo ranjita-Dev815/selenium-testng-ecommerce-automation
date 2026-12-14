@@ -17,4 +17,4 @@ For a real application, do not commit real credentials. Pass them from CI secret
 
 9/9 test cases passed.
 
-![Test results](screenshot/testcase_screenshot.jpg)
+![Test results](screenshot/testcase_screenshot.jpeg)
