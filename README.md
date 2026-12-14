@@ -13,3 +13,8 @@ Failure screenshots: `target/screenshots/`
 - `tests/` test cases and assertions
 
 For a real application, do not commit real credentials. Pass them from CI secrets.
+## Test results
+
+9/9 test cases passed.
+
+![Test results](screenshot/testcase_screenshot.jpg)
