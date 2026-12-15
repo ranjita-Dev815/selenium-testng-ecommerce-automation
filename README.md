@@ -61,6 +61,10 @@ All 9 test cases passed in a local run.
 
 ![Test results](screenshot/testcase_screenshot.jpeg)
 
+## Project walkthrough
+
+Here is the overall walkthrough of the project: [Video](https://drive.google.com/file/d/1CFvZb-I1652GNIQ5j_9oAr4B_sqzowUn/view?usp=sharing)
+
 ## Author
 
 Ranjita Kumari
